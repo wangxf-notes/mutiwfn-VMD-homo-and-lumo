@@ -1,0 +1,13 @@
+Using Multiwfn+VMD to rapidly plot high quality isosurface map of molecular orbitals 
+I. Analysis
+Import the *.fchk file into Multiwfn   
+0
+Correct the showorb.data with proper HOMO level and LUMO level
+click the showorb.bat 
+waiting......
+
+II. Plotting
+Open VMD
+orb 45(HOMO)
+orb 46(LUMO)
+......
